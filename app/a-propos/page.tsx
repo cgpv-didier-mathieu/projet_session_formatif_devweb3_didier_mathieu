@@ -33,7 +33,6 @@ export default function PageAPropos() {
           <li>TypeScript</li>
           <li>Tailwind CSS</li>
           <li>Prisma</li>
-          <li>MariaDB</li>
         </ul>
 
         <p className="text-slate-600">
