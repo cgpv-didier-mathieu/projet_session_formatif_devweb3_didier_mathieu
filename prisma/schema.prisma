@@ -7,6 +7,12 @@ datasource db {
   provider = "mysql"
 }
 
+enum Position {
+  ATTAQUANT
+  DEFENSEUR
+  GARDIEN
+}
+
 model equipes {
   id      Int       @id @default(autoincrement())
   nom     String    @db.VarChar(50)
@@ -21,6 +27,7 @@ model joueurs {
   nom            String   @db.VarChar(30)
   date_naissance DateTime @db.Date
   numero         Int
+  position       Position
   equipes        equipes  @relation(fields: [id_equipe], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "joueurs_ibfk_1")
 
   @@index([id_equipe], map: "id_equipe")

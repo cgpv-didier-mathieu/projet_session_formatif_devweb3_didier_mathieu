@@ -31,6 +31,7 @@ async function main() {
         nom: "Matheson",
         date_naissance: new Date("1994-02-27"),
         numero: 8,
+        position: "DEFENSEUR",
         id_equipe: canadiens.id,
       },
       {
@@ -38,6 +39,7 @@ async function main() {
         nom: "Caufield",
         date_naissance: new Date("2001-01-02"),
         numero: 13,
+        position: "ATTAQUANT",
         id_equipe: canadiens.id,
       },
       {
@@ -45,6 +47,7 @@ async function main() {
         nom: "Suzuki",
         date_naissance: new Date("1999-08-10"),
         numero: 14,
+        position: "ATTAQUANT",
         id_equipe: canadiens.id,
       },
       {
@@ -52,6 +55,7 @@ async function main() {
         nom: "Newhook",
         date_naissance: new Date("2001-01-28"),
         numero: 15,
+        position: "ATTAQUANT",
         id_equipe: canadiens.id,
       },
       {
@@ -59,6 +63,7 @@ async function main() {
         nom: "Anderson",
         date_naissance: new Date("1994-05-07"),
         numero: 17,
+        position: "ATTAQUANT",
         id_equipe: canadiens.id,
       },
       {
@@ -66,6 +71,7 @@ async function main() {
         nom: "Slafkovsky",
         date_naissance: new Date("2004-03-30"),
         numero: 20,
+        position: "ATTAQUANT",
         id_equipe: canadiens.id,
       },
       {
@@ -73,6 +79,7 @@ async function main() {
         nom: "Guhle",
         date_naissance: new Date("2002-01-18"),
         numero: 21,
+        position: "DEFENSEUR",
         id_equipe: canadiens.id,
       },
       {
@@ -80,6 +87,7 @@ async function main() {
         nom: "Danault",
         date_naissance: new Date("1993-02-24"),
         numero: 24,
+        position: "ATTAQUANT",
         id_equipe: canadiens.id,
       },
       {
@@ -87,6 +95,7 @@ async function main() {
         nom: "Fowler",
         date_naissance: new Date("2004-11-24"),
         numero: 32,
+        position: "GARDIEN",
         id_equipe: canadiens.id,
       },
       {
@@ -94,6 +103,7 @@ async function main() {
         nom: "Carrier",
         date_naissance: new Date("1996-10-08"),
         numero: 45,
+        position: "DEFENSEUR",
         id_equipe: canadiens.id,
       },
       {
@@ -101,6 +111,7 @@ async function main() {
         nom: "Hutson",
         date_naissance: new Date("2004-02-14"),
         numero: 48,
+        position: "DEFENSEUR",
         id_equipe: canadiens.id,
       },
       {
@@ -108,6 +119,7 @@ async function main() {
         nom: "Dobson",
         date_naissance: new Date("2000-01-07"),
         numero: 53,
+        position: "DEFENSEUR",
         id_equipe: canadiens.id,
       },
       {
@@ -115,6 +127,7 @@ async function main() {
         nom: "Xhekaj",
         date_naissance: new Date("2004-06-27"),
         numero: 63,
+        position: "ATTAQUANT",
         id_equipe: canadiens.id,
       },
       {
@@ -122,6 +135,7 @@ async function main() {
         nom: "Reinbacher",
         date_naissance: new Date("2004-10-25"),
         numero: 64,
+        position: "DEFENSEUR",
         id_equipe: canadiens.id,
       },
       {
@@ -129,6 +143,7 @@ async function main() {
         nom: "Xhekaj",
         date_naissance: new Date("2001-01-30"),
         numero: 72,
+        position: "DEFENSEUR",
         id_equipe: canadiens.id,
       },
       {
@@ -136,6 +151,7 @@ async function main() {
         nom: "Dobes",
         date_naissance: new Date("2001-05-27"),
         numero: 75,
+        position: "GARDIEN",
         id_equipe: canadiens.id,
       },
       {
@@ -143,6 +159,7 @@ async function main() {
         nom: "Bolduc",
         date_naissance: new Date("2003-02-24"),
         numero: 76,
+        position: "ATTAQUANT",
         id_equipe: canadiens.id,
       },
       {
@@ -150,6 +167,7 @@ async function main() {
         nom: "Texier",
         date_naissance: new Date("1999-09-13"),
         numero: 85,
+        position: "ATTAQUANT",
         id_equipe: canadiens.id,
       },
       {
@@ -157,6 +175,7 @@ async function main() {
         nom: "Larkin",
         date_naissance: new Date("1996-07-30"),
         numero: 89,
+        position: "ATTAQUANT",
         id_equipe: canadiens.id,
       },
       {
@@ -164,6 +183,7 @@ async function main() {
         nom: "Kapanen",
         date_naissance: new Date("2003-07-29"),
         numero: 91,
+        position: "ATTAQUANT",
         id_equipe: canadiens.id,
       },
       {
@@ -171,6 +191,7 @@ async function main() {
         nom: "Demidov",
         date_naissance: new Date("2005-12-10"),
         numero: 93,
+        position: "ATTAQUANT",
         id_equipe: canadiens.id,
       },
       {
@@ -178,6 +199,7 @@ async function main() {
         nom: "Beck",
         date_naissance: new Date("2004-02-03"),
         numero: 62,
+        position: "ATTAQUANT",
         id_equipe: canadiens.id,
       },
       {
@@ -185,6 +207,7 @@ async function main() {
         nom: "Evans",
         date_naissance: new Date("1996-06-02"),
         numero: 71,
+        position: "ATTAQUANT",
         id_equipe: canadiens.id,
       },
       {
@@ -192,6 +215,7 @@ async function main() {
         nom: "Tanev",
         date_naissance: new Date("1989-12-20"),
         numero: 8,
+        position: "DEFENSEUR",
         id_equipe: mapleLeafs.id,
       },
       {
@@ -199,6 +223,7 @@ async function main() {
         nom: "MacEwen",
         date_naissance: new Date("1996-07-08"),
         numero: 19,
+        position: "ATTAQUANT",
         id_equipe: mapleLeafs.id,
       },
       {
@@ -206,6 +231,7 @@ async function main() {
         nom: "Paul",
         date_naissance: new Date("1995-03-20"),
         numero: 20,
+        position: "ATTAQUANT",
         id_equipe: mapleLeafs.id,
       },
       {
@@ -213,6 +239,7 @@ async function main() {
         nom: "McCabe",
         date_naissance: new Date("1993-10-12"),
         numero: 22,
+        position: "DEFENSEUR",
         id_equipe: mapleLeafs.id,
       },
       {
@@ -220,6 +247,7 @@ async function main() {
         nom: "Duhaime",
         date_naissance: new Date("1997-05-22"),
         numero: 24,
+        position: "ATTAQUANT",
         id_equipe: mapleLeafs.id,
       },
       {
@@ -227,6 +255,7 @@ async function main() {
         nom: "Stecher",
         date_naissance: new Date("1994-04-07"),
         numero: 28,
+        position: "DEFENSEUR",
         id_equipe: mapleLeafs.id,
       },
       {
@@ -234,6 +263,7 @@ async function main() {
         nom: "Matthews",
         date_naissance: new Date("1997-09-17"),
         numero: 34,
+        position: "ATTAQUANT",
         id_equipe: mapleLeafs.id,
       },
       {
@@ -241,6 +271,7 @@ async function main() {
         nom: "Mermis",
         date_naissance: new Date("1994-01-05"),
         numero: 36,
+        position: "DEFENSEUR",
         id_equipe: mapleLeafs.id,
       },
       {
@@ -248,6 +279,7 @@ async function main() {
         nom: "Stolarz",
         date_naissance: new Date("1994-01-20"),
         numero: 41,
+        position: "GARDIEN",
         id_equipe: mapleLeafs.id,
       },
       {
@@ -255,6 +287,7 @@ async function main() {
         nom: "Raddysh",
         date_naissance: new Date("1996-02-28"),
         numero: 43,
+        position: "DEFENSEUR",
         id_equipe: mapleLeafs.id,
       },
       {
@@ -262,6 +295,7 @@ async function main() {
         nom: "Rielly",
         date_naissance: new Date("1994-03-09"),
         numero: 44,
+        position: "DEFENSEUR",
         id_equipe: mapleLeafs.id,
       },
       {
@@ -269,6 +303,7 @@ async function main() {
         nom: "Cowan",
         date_naissance: new Date("2005-05-20"),
         numero: 53,
+        position: "ATTAQUANT",
         id_equipe: mapleLeafs.id,
       },
       {
@@ -276,6 +311,7 @@ async function main() {
         nom: "Bobrovsky",
         date_naissance: new Date("1988-09-20"),
         numero: 72,
+        position: "GARDIEN",
         id_equipe: mapleLeafs.id,
       },
       {
@@ -283,6 +319,7 @@ async function main() {
         nom: "Blueger",
         date_naissance: new Date("1994-08-15"),
         numero: 73,
+        position: "ATTAQUANT",
         id_equipe: mapleLeafs.id,
       },
       {
@@ -290,6 +327,7 @@ async function main() {
         nom: "Tverberg",
         date_naissance: new Date("2002-01-30"),
         numero: 77,
+        position: "ATTAQUANT",
         id_equipe: mapleLeafs.id,
       },
       {
@@ -297,6 +335,7 @@ async function main() {
         nom: "Joshua",
         date_naissance: new Date("1996-05-15"),
         numero: 81,
+        position: "ATTAQUANT",
         id_equipe: mapleLeafs.id,
       },
       {
@@ -304,6 +343,7 @@ async function main() {
         nom: "McWard",
         date_naissance: new Date("2001-06-09"),
         numero: 82,
+        position: "DEFENSEUR",
         id_equipe: mapleLeafs.id,
       },
       {
@@ -311,6 +351,7 @@ async function main() {
         nom: "Nylander",
         date_naissance: new Date("1996-05-01"),
         numero: 88,
+        position: "ATTAQUANT",
         id_equipe: mapleLeafs.id,
       },
       {
@@ -318,6 +359,7 @@ async function main() {
         nom: "Brisson",
         date_naissance: new Date("2001-10-22"),
         numero: 90,
+        position: "ATTAQUANT",
         id_equipe: mapleLeafs.id,
       },
       {
@@ -325,6 +367,7 @@ async function main() {
         nom: "Tavares",
         date_naissance: new Date("1990-09-20"),
         numero: 91,
+        position: "ATTAQUANT",
         id_equipe: mapleLeafs.id,
       },
       {
@@ -332,6 +375,7 @@ async function main() {
         nom: "McKenna",
         date_naissance: new Date("2007-12-20"),
         numero: 92,
+        position: "ATTAQUANT",
         id_equipe: mapleLeafs.id,
       },
       {
@@ -339,6 +383,7 @@ async function main() {
         nom: "Ekman-Larsson",
         date_naissance: new Date("1991-07-17"),
         numero: 95,
+        position: "DEFENSEUR",
         id_equipe: mapleLeafs.id,
       },
       {
@@ -346,6 +391,7 @@ async function main() {
         nom: "Roslovic",
         date_naissance: new Date("1997-01-29"),
         numero: 96,
+        position: "ATTAQUANT",
         id_equipe: mapleLeafs.id,
       },
     ],

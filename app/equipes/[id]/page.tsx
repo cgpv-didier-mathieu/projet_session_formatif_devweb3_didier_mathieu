@@ -42,6 +42,10 @@ async function DetailsEquipe({ params }: Props) {
     orderBy: { numero: "asc" },
   });
 
+  const attaquants = joueurs.filter((j) => j.position === "ATTAQUANT");
+  const defenseurs = joueurs.filter((j) => j.position === "DEFENSEUR");
+  const gardiens = joueurs.filter((j) => j.position === "GARDIEN");
+
   if (!equipe) {
     return (
       <p className="rounded-xl border border-red-200 bg-red-50 p-6 text-center font-semibold text-red-700">
@@ -101,9 +105,14 @@ async function DetailsEquipe({ params }: Props) {
           </p>
         </div>
 
-        {joueurs.length > 0 ? (
+        {/* Attaquants */}
+        <section className="mb-10">
+          <h2 className="mb-4 text-2xl font-extrabold text-slate-950">
+            Attaquants
+          </h2>
+
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {joueurs.map((j) => (
+            {attaquants.map((j) => (
               <div
                 key={j.id}
                 className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-md"
@@ -137,11 +146,93 @@ async function DetailsEquipe({ params }: Props) {
               </div>
             ))}
           </div>
-        ) : (
-          <p className="rounded-xl border border-slate-200 bg-white p-6 text-center text-slate-500">
-            Aucun joueur n'est inscrit dans cette équipe.
-          </p>
-        )}
+        </section>
+
+        {/* Défenseurs */}
+        <section className="mb-10">
+          <h2 className="mb-4 text-2xl font-extrabold text-slate-950">
+            Défenseurs
+          </h2>
+
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {defenseurs.map((j) => (
+              <div
+                key={j.id}
+                className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-md"
+              >
+                <div className="flex items-start justify-between gap-4">
+                  <div>
+                    <h3 className="text-lg font-bold text-slate-900">
+                      #{j.numero} {j.prenom} {j.nom}
+                    </h3>
+
+                    <div className="mt-4">
+                      <p className="text-sm text-slate-500">
+                        Date de naissance
+                      </p>
+                      <p className="mt-1 font-medium text-slate-700">
+                        {j.date_naissance.toLocaleDateString("fr-CA", {
+                          timeZone: "UTC",
+                        })}
+                      </p>
+                    </div>
+                  </div>
+
+                  <button
+                    type="button"
+                    className="shrink-0 rounded-lg p-2 text-red-600 transition hover:bg-red-50"
+                    aria-label={`Supprimer ${j.prenom} ${j.nom}`}
+                  >
+                    <Trash2 size={22} />
+                  </button>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Gardiens */}
+        <section className="mb-10">
+          <h2 className="mb-4 text-2xl font-extrabold text-slate-950">
+            Gardiens
+          </h2>
+
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {gardiens.map((j) => (
+              <div
+                key={j.id}
+                className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-md"
+              >
+                <div className="flex items-start justify-between gap-4">
+                  <div>
+                    <h3 className="text-lg font-bold text-slate-900">
+                      #{j.numero} {j.prenom} {j.nom}
+                    </h3>
+
+                    <div className="mt-4">
+                      <p className="text-sm text-slate-500">
+                        Date de naissance
+                      </p>
+                      <p className="mt-1 font-medium text-slate-700">
+                        {j.date_naissance.toLocaleDateString("fr-CA", {
+                          timeZone: "UTC",
+                        })}
+                      </p>
+                    </div>
+                  </div>
+
+                  <button
+                    type="button"
+                    className="shrink-0 rounded-lg p-2 text-red-600 transition hover:bg-red-50"
+                    aria-label={`Supprimer ${j.prenom} ${j.nom}`}
+                  >
+                    <Trash2 size={22} />
+                  </button>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
       </div>
     </div>
   );
