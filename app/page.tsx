@@ -1,3 +1,4 @@
+// Style de l'application entièrement généré avec l'aide de ChatGPT.
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
