@@ -5,13 +5,23 @@ const adapter = new PrismaMariaDb(process.env.DATABASE_URL!);
 
 const prisma = new PrismaClient({ adapter });
 
+// Les images des logos proviennent d'un repo github que j'avais fait en app mobile 1
+// https://github.com/cgpv-didier-mathieu/assets-projet-final-appmobile
 async function main() {
   const canadiens = await prisma.equipes.create({
-    data: { nom: "Canadiens de Montréal" },
+    data: {
+      nom: "Canadiens de Montréal",
+      logoUrl:
+        "https://github.com/cgpv-didier-mathieu/assets-projet-final-appmobile/blob/main/assets/images/NHL/Canadiens.png?raw=true",
+    },
   });
 
   const mapleLeafs = await prisma.equipes.create({
-    data: { nom: "Maple Leafs de Toronto" },
+    data: {
+      nom: "Maple Leafs de Toronto",
+      logoUrl:
+        "https://github.com/cgpv-didier-mathieu/assets-projet-final-appmobile/blob/main/assets/images/NHL/MapleLeafs.png?raw=true",
+    },
   });
 
   await prisma.joueurs.createMany({
