@@ -66,6 +66,13 @@ export default function PageEquipes() {
         <p className="mt-2 text-slate-500">
           Consultez les équipes et leurs effectifs.
         </p>
+        <Link
+          href="/equipes/nouveau"
+          className="mt-5 inline-flex items-center gap-2 rounded-lg bg-red-600 px-3 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-red-700 hover:shadow-md"
+        >
+          <span className="text-lg">+</span>
+          Ajouter une équipe
+        </Link>
       </div>
 
       <Suspense
