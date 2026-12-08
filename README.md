@@ -44,13 +44,13 @@ Modifiez ensuite les informations de connexion dans le fichier `.env` pour qu'el
 
 Générez le client Prisma :
 
-````bash
+```bash
 npx prisma migrate reset
 ```
 
 ```bash
 npx prisma generate
-````
+```
 
 Lancer le seed avec :
 
