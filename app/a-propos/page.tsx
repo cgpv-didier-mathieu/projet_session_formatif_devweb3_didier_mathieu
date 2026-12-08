@@ -17,8 +17,31 @@ export default function PageAPropos() {
           À propos
         </h1>
 
-        <p className="text-lg leading-relaxed text-slate-600">
-          Cette application a été créée par moi.
+        <p className="mb-6 text-lg leading-relaxed text-slate-600">
+          Ce projet est un travail formatif réalisé dans le cadre du cours
+          DevWeb3. Il consiste à développer une application Web permettant
+          d'ajouter, de consulter, de modifier et de supprimer des équipes et
+          des joueurs de hockey.
+        </p>
+
+        <p className="mb-3 font-semibold text-slate-900">
+          Technologies utilisées :
+        </p>
+
+        <ul className="mb-6 list-inside list-disc space-y-2 text-slate-600">
+          <li>Next.js et React</li>
+          <li>TypeScript</li>
+          <li>Tailwind CSS</li>
+          <li>Prisma</li>
+          <li>MariaDB</li>
+        </ul>
+
+        <p className="text-slate-600">
+          Ce projet a été réalisé par Didier Mathieu.
+        </p>
+
+        <p className="mt-2 text-sm text-slate-500">
+          Le visuel de l'application a été réalisé avec l'aide de ChatGPT.
         </p>
       </div>
     </main>
