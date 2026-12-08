@@ -4,6 +4,9 @@ import { connection } from "next/server";
 import { Suspense } from "react";
 import Link from "next/link";
 import { Trash2 } from "lucide-react";
+import { supprimerEquipe } from "@/app/actions/equipes.actions";
+import { supprimerJoueur } from "@/app/actions/joueurs.actions";
+import BoutonSupprimer from "@/components/BoutonSupprimer";
 
 type Props = {
   params: Promise<{ id: string }>;
@@ -87,13 +90,10 @@ async function DetailsEquipe({ params }: Props) {
           </div>
         </div>
 
-        <button
-          type="button"
-          className="rounded-lg p-2 text-red-600 transition hover:bg-red-50"
-          aria-label="Supprimer l'équipe"
-        >
-          <Trash2 size={22} />
-        </button>
+        <BoutonSupprimer
+          action={supprimerEquipe.bind(null, equipe.id)}
+          message={`Voulez-vous vraiment supprimer l'équipe ${equipe.nom} ?`}
+        />
       </div>
       <div>
         <div className="mb-6 border-b border-slate-200 pb-4">
@@ -104,13 +104,10 @@ async function DetailsEquipe({ params }: Props) {
             Consultez les joueurs de cette équipe.
           </p>
         </div>
-
-        {/* Attaquants */}
         <section className="mb-10">
           <h2 className="mb-4 text-2xl font-extrabold text-slate-950">
             Attaquants
           </h2>
-
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {attaquants.map((j) => (
               <div
@@ -134,26 +131,20 @@ async function DetailsEquipe({ params }: Props) {
                       </p>
                     </div>
                   </div>
-
-                  <button
-                    type="button"
-                    className="shrink-0 rounded-lg p-2 text-red-600 transition hover:bg-red-50"
-                    aria-label={`Supprimer ${j.prenom} ${j.nom}`}
-                  >
-                    <Trash2 size={22} />
-                  </button>
+                  <BoutonSupprimer
+                    action={supprimerJoueur.bind(null, j.id)}
+                    message={`Voulez-vous vraiment supprimer le joueur ${j.prenom} ${j.nom} ?`}
+                  />
                 </div>
               </div>
             ))}
           </div>
         </section>
 
-        {/* Défenseurs */}
         <section className="mb-10">
           <h2 className="mb-4 text-2xl font-extrabold text-slate-950">
             Défenseurs
           </h2>
-
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {defenseurs.map((j) => (
               <div
@@ -178,20 +169,16 @@ async function DetailsEquipe({ params }: Props) {
                     </div>
                   </div>
 
-                  <button
-                    type="button"
-                    className="shrink-0 rounded-lg p-2 text-red-600 transition hover:bg-red-50"
-                    aria-label={`Supprimer ${j.prenom} ${j.nom}`}
-                  >
-                    <Trash2 size={22} />
-                  </button>
+                  <BoutonSupprimer
+                    action={supprimerJoueur.bind(null, j.id)}
+                    message={`Voulez-vous vraiment supprimer le joueur ${j.prenom} ${j.nom} ?`}
+                  />
                 </div>
               </div>
             ))}
           </div>
         </section>
 
-        {/* Gardiens */}
         <section className="mb-10">
           <h2 className="mb-4 text-2xl font-extrabold text-slate-950">
             Gardiens
@@ -221,13 +208,10 @@ async function DetailsEquipe({ params }: Props) {
                     </div>
                   </div>
 
-                  <button
-                    type="button"
-                    className="shrink-0 rounded-lg p-2 text-red-600 transition hover:bg-red-50"
-                    aria-label={`Supprimer ${j.prenom} ${j.nom}`}
-                  >
-                    <Trash2 size={22} />
-                  </button>
+                  <BoutonSupprimer
+                    action={supprimerJoueur.bind(null, j.id)}
+                    message={`Voulez-vous vraiment supprimer le joueur ${j.prenom} ${j.nom} ?`}
+                  />
                 </div>
               </div>
             ))}

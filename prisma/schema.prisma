@@ -22,13 +22,13 @@ model equipes {
 
 model joueurs {
   id             Int      @id @default(autoincrement())
-  id_equipe      Int
+  id_equipe      Int?
   prenom         String   @db.VarChar(30)
   nom            String   @db.VarChar(30)
   date_naissance DateTime @db.Date
   numero         Int
   position       Position
-  equipes        equipes  @relation(fields: [id_equipe], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "joueurs_ibfk_1")
+  equipes        equipes? @relation(fields: [id_equipe], references: [id], onDelete: SetNull, onUpdate: NoAction)
 
   @@index([id_equipe], map: "id_equipe")
 }
